@@ -1,0 +1,24 @@
+{
+  "name": "TKA 2025",
+  "short_name": "TKA 2025",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait",
+  "description": "Persiapan TKA 2025",
+  "icons": [
+    {
+      "src": "https://i.imghippo.com/files/xbYy2711Wk.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.imghippo.com/files/xbYy2711Wk.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
