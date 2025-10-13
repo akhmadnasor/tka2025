@@ -1,9 +1,9 @@
-const CACHE_NAME = 'Perkalian'; 
+const CACHE_NAME = 'SCI_BATTLE'; 
 const urlsToCache = [
     '/',
     '/index.html',
     // manifest.json dihapus dari sini agar tidak di-cache saat instalasi
-    'https://i.imghippo.com/files/xbYy2711Wk.png'
+    'https://lh3.googleusercontent.com/d/1_nLcKpxTUkLNcev2wTZLjhNjV-SJka4D'
 ];
 
 // Event install: cache file-file dasar aplikasi
